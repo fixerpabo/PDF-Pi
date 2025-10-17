@@ -1,0 +1,8 @@
+/target
+libpdfium.so
+libpdfium.dylib
+pdfium.dll
+/*.pdf
+/*.png
+/*.jpg
+/*.txt

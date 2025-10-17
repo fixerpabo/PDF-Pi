@@ -1,0 +1,22 @@
+[package]
+name = "pdfium"
+version = "0.9.5"
+edition = "2021"
+rust-version = "1.80"
+description = "Modern Rust interface to PDFium, the PDF library from Google"
+keywords = ["pdf", "pdfium"]
+license = "GPL-3.0"
+readme = "README.md"
+repository = "https://github.com/newinnovations/pdfium-rs"
+homepage = "https://github.com/newinnovations/pdfium-rs"
+exclude = ["resources/*.pdf"]
+
+[dependencies]
+bitflags = "2.9.1"
+libloading = "0.8.8"
+image = { version = "0.25.6", default-features = false, features = ["jpeg", "png"] }
+parking_lot = "0.12.4"
+
+[features]
+# default = ["debug_print"]
+debug_print = []
